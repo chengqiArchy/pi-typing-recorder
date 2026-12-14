@@ -1,0 +1,15 @@
+{
+	"name": "pi-typing-recorder",
+	"version": "0.1.0",
+	"description": "Records how a person types each prompt in Pi, paired with the agent's answer (local files, opt-in).",
+	"type": "module",
+	"private": true,
+	"keywords": ["pi-package"],
+	"engines": { "node": ">=22.19.0" },
+	"scripts": { "test": "node --test test/*.test.ts" },
+	"pi": { "extensions": ["./extensions/typing-recorder.ts"] },
+	"peerDependencies": {
+		"@earendil-works/pi-coding-agent": "*",
+		"@earendil-works/pi-tui": "*"
+	}
+}
